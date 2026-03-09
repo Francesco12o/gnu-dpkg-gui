@@ -1,0 +1,13 @@
+window {
+    background: #d6d6d6;
+}
+
+button {
+    border-radius: 0;
+    border: 1px solid #000;
+    background: #c0c0c0;
+}
+
+listview {
+    background: white;
+}

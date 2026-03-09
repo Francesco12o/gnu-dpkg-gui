@@ -1,0 +1,17 @@
+Build:
+
+cd cgdg
+gcc file_access.c -o gdgui-list
+
+Run:
+
+cd ..
+./run-gdgui.sh
+
+Usage:
+
+1. Scan Home directory
+2. Select .deb package
+3. Click install
+4. xterm will show dpkg output
+
